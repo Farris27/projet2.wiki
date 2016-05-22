@@ -20,9 +20,9 @@ Intégration du moteur de recherche pour les articles : Fait le 19/05/16 par Arn
 
 Mise en place du backoffice pour la table événement : Fait le 19/05/16 par Benjamin
 
-Mise en place du système d'abonnement par paypal : Réalisation pour le 21/05/16 par Benjamin
+Mise en place du système d'abonnement par paypal : Fait pour le 21/05/16 par Benjamin
 
-Finalisation du cahier des charges : Réalisation pour le 22/05/16 par Benjamin
+Finalisation du cahier des charges : Fait pour le 22/05/16 par Benjamin
 
 Mise en ligne du projet : Réalisation pour le 22/05/2016 par Arnaud
  
