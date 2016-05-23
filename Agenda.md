@@ -24,5 +24,5 @@ Mise en place du système d'abonnement par paypal : Fait pour le 21/05/16 par Be
 
 Finalisation du cahier des charges : Fait pour le 22/05/16 par Benjamin
 
-Mise en ligne du projet : Réalisation pour le 22/05/2016 par Arnaud
+Mise en ligne du projet : Fait pour le 23/05/2016 par Arnaud
  
